@@ -7,4 +7,4 @@ $ git clone git@github.com:o-joh4869/GCL-Project.git [複製を置くディレ�
 
 ローカルGitリポジトリの「複製」を選び`https://github.com/o-joh4869/GCL-Project.git`と入力、複製する場所を指定したら「複製」をクリックする。
 
-
+![Visual Studio でクローンする](wiki/image/clone.png)  
