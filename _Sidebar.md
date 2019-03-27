@@ -6,5 +6,6 @@
 - [その他](その他)
 
 # 外部リンク
+- [DxLibリファレンスページ](https://dxlib.xsrv.jp/dxfunc.html)
 - [ゲーム制作講座資料](https://github.com/o-joh4869/18GameCreateLecture)
 - [Git講座資料](https://github.com/mattyan1053/GitLec)
